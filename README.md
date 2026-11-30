@@ -18,7 +18,7 @@ the year.
 | Repository | <https://github.com/aspaiconference/aspai> (**public**: anyone can read every file and every past commit) |
 | Hosting | GitHub Pages, deployed from branch `main`, folder `/` (root) |
 | Domain registrar and DNS | Gabia (gabia.com). Registered 2026-02-05, **expires 2028-02-05** |
-| Current state | `2026/` is archived (event held August 2026). `2027/` is a single placeholder page, work in progress |
+| Current state | `2026/` is archived (event held August 2026). `2027/` (QUT, Brisbane) is a single placeholder page, work in progress |
 
 ---
 
@@ -45,7 +45,7 @@ the year.
 ├── index.html     Series home page: list of all editions (Next / Latest / Past)
 ├── assets/        Used ONLY by the series home page
 │   ├── style.css
-│   └── editions/  One thumbnail per edition, named <year>.jpg (2:1 aspect ratio)
+│   └── editions/  One folder per edition (<year>/) holding its thumbnail (2:1 aspect ratio)
 ├── 404.html       Sends old pre-2027 URLs on to /2026/... (see "Legacy URLs" below)
 ├── 2026/          ASPAI 2026 site. The event is over; this is an archive. Do not edit.
 ├── 2027/          ASPAI 2027 site. Work in progress (index.html + style.css so far)
@@ -154,8 +154,7 @@ Things to know:
 
 `aspaiconference.org` has **no MX record**, so it cannot receive email. Every contact address
 on the site must be a mailbox somewhere else. The series home page and the 2027 page
-currently show the placeholder `contact@email.com`; replace it once the real contact is
-decided. If you ever want addresses like `info@aspaiconference.org`, set up an email
+use `aspaiconference@gmail.com`. If you ever want addresses like `info@aspaiconference.org`, set up an email
 forwarding service at Gabia. Add only the MX/TXT records it needs and **do not change the A
 or CNAME records**.
 
@@ -284,13 +283,12 @@ already about 110 MB. Compress PDFs before committing them, and put very large d
    - Google Form links (`forms.gle/...`). The 2026 stand-alone promotion pages also contain
      the placeholder link `https://forms.gle/XXXXXXXXXXXX`; replace it if you copy those pages
    - Contact email. **`eon7777@postech.ac.kr` is no longer a valid contact; do not copy it
-     into 2027 pages.** Use `contact@email.com` until the real address is decided, then
-     replace every occurrence
+     into 2027 pages.** Use `aspaiconference@gmail.com`
 5. **Site search:** if you reuse `2026/search.js`, rewrite the `searchIndex` list at the top
    of the file so it describes the 2027 pages.
 6. **Before launch,** search the folder for leftovers:
    ```bash
-   grep -rn "2026\|contact@email.com\|XXXXXXXX" 2027/
+   grep -rn "2026\|XXXXXXXX" 2027/
    ```
 
 ---
@@ -301,18 +299,18 @@ The comment at the top of the root `index.html` lists the places to change. Edit
 listed newest first. Each entry has a thumbnail on the left, and the edition name with venue
 and dates on the right.
 
-- **When the venue and dates are fixed:** update the top-menu link `Next: 2027 – TBA`, the
-  `2027 – TBA` item in the `Past` dropdown, and the venue/date line of the 2027 entry. Add a
-  thumbnail photo as `assets/editions/2027.jpg` (2:1 aspect ratio) and replace the text-only
-  "2027" box with an `<img>`, following the 2026 entry.
+- **When the dates are fixed:** the venue (QUT, Brisbane) and thumbnail are already in
+  place. Add the dates to the 2027 entry's meta line (currently "Dates to be announced").
+- **A new edition without a photo yet:** use the text-only box
+  (`class="edition-thumb edition-thumb-tba"`, containing the year). Once a photo exists, put
+  it in `assets/editions/<year>/` and swap the box for an `<img>`, following the 2026 entry.
 - **When the event is over:** point the `Latest` menu link to that year, and move
   `id="past"` to that year's entry. (`id="past"` marks the most recent finished edition;
   clicking `Past` on desktop scrolls to it.)
 - **When preparation for the next year (2028) starts:** copy `2027/style.css` and a basic
   `index.html` into a new `2028/` folder. Point `Next` to 2028, and add a 2028 item at the top
   of both the `Past` dropdown and the edition list.
-- `contact@email.com` on this page is a placeholder (2 places). Replace it with the real
-  contact.
+- The contact address on this page is `aspaiconference@gmail.com` (2 places).
 
 ---
 

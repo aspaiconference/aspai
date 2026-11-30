@@ -11,8 +11,7 @@
          ② 상단 메뉴 "Past" 드롭다운: 새 연도를 맨 위에 추가
          ③ 행사 목록: 새 연도 항목을 맨 위에 추가 (최신 연도가 위)
          ④ id="past" 는 "이미 끝난 행사 중 가장 최근 항목"에 붙입니다 (PC에서 "Past"를 클릭하면 이동)
-       썸네일 사진은 assets/editions/<연도>.jpg (가로:세로 = 2:1 권장)
-       contact@email.com 은 샘플 주소입니다 (2곳). 실제 연락처로 바꾸세요.
+       썸네일 사진은 assets/editions/<연도>/ 폴더 (가로:세로 = 2:1 권장)
        ============================================================ -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -23,7 +22,7 @@
   <!-- Top Bar -->
   <div class="top-bar">
     <div class="container top-bar-inner">
-      <a href="mailto:contact@email.com">Contact Us</a>
+      <a href="mailto:aspaiconference@gmail.com">Contact Us</a>
     </div>
   </div>
 
@@ -44,12 +43,12 @@
   <nav class="main-nav">
     <div class="container">
       <ul class="nav-menu">
-        <li><a href="2027/">Next: 2027 – TBA</a></li>
+        <li><a href="2027/">Next: 2027 – Brisbane/Australia</a></li>
         <li><a href="2026/">Latest: 2026 – Pohang/Korea</a></li>
         <li class="has-dropdown">
           <a href="#past">Past</a>
           <ul class="dropdown">
-            <li><a href="2027/">2027 – TBA</a></li>
+            <li><a href="2027/">2027 – Brisbane/Australia</a></li>
             <li><a href="2026/">2026 – Pohang/Korea</a></li>
           </ul>
         </li>
@@ -62,14 +61,18 @@
       <div class="container series-container">
         <ul class="edition-list">
           <li class="edition">
-            <a href="2027/" class="edition-thumb edition-thumb-tba" aria-label="ASPAI 2027">2027</a>
+            <a href="2027/" class="edition-thumb">
+              <img src="assets/editions/2027/2027-gardens-point-campus.jpg"
+                   alt="Brisbane, QUT Gardens Point campus"
+                   style="object-position: center top" />
+            </a>
             <div class="edition-body">
               <h2 class="edition-title"><a href="2027/">Asia-Pacific Symposium on Process and AI 2027</a></h2>
-              <p class="edition-meta">Venue and dates to be announced</p>
+              <p class="edition-meta">Brisbane/Australia, QUT, August 2–5, 2027</p>
             </div>
           </li>
           <li class="edition" id="past">
-            <a href="2026/" class="edition-thumb"><img src="assets/editions/2026.jpg" alt="Pohang, POSTECH" /></a>
+            <a href="2026/" class="edition-thumb"><img src="assets/editions/2026/2026.jpg" alt="Pohang, POSTECH" /></a>
             <div class="edition-body">
               <h2 class="edition-title"><a href="2026/">Asia-Pacific Symposium on Process and AI 2026</a></h2>
               <p class="edition-meta">Seoul &amp; Pohang/Korea, August 24–28, 2026</p>
@@ -86,7 +89,7 @@
       <div class="footer-links">
         <a href="2027/">ASPAI 2027</a>
         <a href="2026/">ASPAI 2026</a>
-        <a href="mailto:contact@email.com">Contact</a>
+        <a href="mailto:aspaiconference@gmail.com">Contact</a>
       </div>
       <p class="footer-copy">© ASPAI – Asia-Pacific Symposium on Process and Artificial Intelligence. All Rights Reserved.</p>
     </div>
