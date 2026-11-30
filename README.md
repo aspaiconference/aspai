@@ -18,7 +18,7 @@ the year.
 | Repository | <https://github.com/aspaiconference/aspai> (**public**: anyone can read every file and every past commit) |
 | Hosting | GitHub Pages, deployed from branch `main`, folder `/` (root) |
 | Domain registrar and DNS | Gabia (gabia.com). Registered 2026-02-05, **expires 2028-02-05** |
-| Current state | `2026/` is archived (event held August 2026). `2027/` (QUT, Brisbane) is a single placeholder page, work in progress |
+| Current state | `2026/` is archived (event held August 2026). `2027/` (QUT, Brisbane, 2–5 August 2027) has a home page and a Call for Papers page, work in progress |
 
 ---
 
@@ -48,7 +48,7 @@ the year.
 │   └── editions/  One folder per edition (<year>/) holding its thumbnail (2:1 aspect ratio)
 ├── 404.html       Sends old pre-2027 URLs on to /2026/... (see "Legacy URLs" below)
 ├── 2026/          ASPAI 2026 site. The event is over; this is an archive. Do not edit.
-├── 2027/          ASPAI 2027 site. Work in progress (index.html + style.css so far)
+├── 2027/          ASPAI 2027 site. Work in progress (home page, call-for-papers.html, style.css, images/)
 ├── .gitignore
 └── README.md
 ```
@@ -299,8 +299,6 @@ The comment at the top of the root `index.html` lists the places to change. Edit
 listed newest first. Each entry has a thumbnail on the left, and the edition name with venue
 and dates on the right.
 
-- **When the dates are fixed:** the venue (QUT, Brisbane) and thumbnail are already in
-  place. Add the dates to the 2027 entry's meta line (currently "Dates to be announced").
 - **A new edition without a photo yet:** use the text-only box
   (`class="edition-thumb edition-thumb-tba"`, containing the year). Once a photo exists, put
   it in `assets/editions/<year>/` and swap the box for an `<img>`, following the 2026 entry.

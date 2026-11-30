@@ -382,6 +382,14 @@ a:hover {
   overflow: hidden;
 }
 
+/* Hero with a campus photo behind a dark overlay (2027 home page) */
+.hero-banner-photo {
+  background:
+    linear-gradient(145deg, rgba(15, 23, 42, 0.82) 0%,
+      rgba(30, 41, 59, 0.7) 50%, rgba(15, 118, 110, 0.6) 100%),
+    url("images/kelvin-grove-campus-1.jpg") center / cover no-repeat;
+}
+
 /* Hero: only the inner content carousel (ASPAI / Summer School) */
 .hero-banner-with-carousel .hero-carousel {
   position: relative;
@@ -469,6 +477,15 @@ a:hover {
   margin: 0 0 var(--space-md);
   letter-spacing: -0.02em;
   line-height: 1.1;
+}
+
+.hero-theme {
+  font-size: clamp(1.15rem, 3vw, 1.6rem);
+  font-style: italic;
+  color: #f1f5f9;
+  max-width: 720px;
+  margin: 0 auto var(--space-lg);
+  line-height: 1.4;
 }
 
 .hero-date {
